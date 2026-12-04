@@ -1,4 +1,4 @@
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/workflows/work-router.yml. Profile digest: b966e5f28ee2. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/workflows/work-router.yml. Profile digest: a8f7638c3609. Update with `software-factory update --force`; consumer edits may be overwritten.
 name: "All Work Router"
 
 # Owns every repository automation trigger. Classifies each event into exactly one route,
@@ -487,8 +487,8 @@ jobs:
       issue-number: ${{ needs.classify.outputs.issue-number }}
       mode: ${{ needs.classify.outputs.refine-mode }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -564,8 +564,8 @@ jobs:
       issue-number: ${{ needs.classify.outputs.issue-number }}
       attempts_so_far: ${{ needs.classify.outputs.implement-attempts }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -632,8 +632,8 @@ jobs:
       issue-number: ${{ needs.classify.outputs.issue-number }}
       mode: ${{ needs.classify.outputs.triage-mode }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -649,8 +649,8 @@ jobs:
       pr-number: ${{ needs.classify.outputs.pr-number }}
       linked-issue: ${{ needs.classify.outputs.linked-issue }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -728,8 +728,8 @@ jobs:
       # A green CI run on a person's pull request, in shadow mode (FR-027).
       human-only: ${{ needs.classify.outputs.human-only || 'false' }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -744,8 +744,8 @@ jobs:
     with:
       trigger-kind: ${{ needs.classify.outputs.trigger-kind }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -763,8 +763,8 @@ jobs:
     with:
       trigger-kind: ${{ needs.classify.outputs.trigger-kind }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
 
@@ -776,8 +776,8 @@ jobs:
     with:
       version-bump: ${{ github.event.inputs.version-bump || 'auto' }}
     secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
-      CODEX_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CODEX_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
       BOT_APP_ID: ${{ secrets.BOT_APP_ID }}
       BOT_PRIVATE_KEY: ${{ secrets.BOT_PRIVATE_KEY }}
@@ -1763,7 +1763,7 @@ jobs:
         id: credit
         if: always()
         env:
-          CREDENTIAL: ${{ secrets.OPENCODE_API_KEY }}
+          CREDENTIAL: ${{ secrets.ANTHROPIC_API_KEY }}
           PROBE: ""
           MODEL: "claude-sonnet-5"
           REFUSAL_SIGNATURE: "insufficient_quota|billing_error|credit balance is too low|payment_required|authentication_failed|invalid_api_key|invalid api key"
@@ -1813,7 +1813,7 @@ jobs:
         id: credit
         if: always()
         env:
-          CREDENTIAL: ${{ secrets.OPENCODE_API_KEY }}
+          CREDENTIAL: ${{ secrets.ANTHROPIC_API_KEY }}
           PROBE: ""
           MODEL: "claude-sonnet-5"
           REFUSAL_SIGNATURE: "insufficient_quota|billing_error|credit balance is too low|payment_required|authentication_failed|invalid_api_key|invalid api key"

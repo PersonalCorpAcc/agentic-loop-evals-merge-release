@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/validate-triage-output/validate-triage-output.sh. Profile digest: b966e5f28ee2. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/validate-triage-output/validate-triage-output.sh. Profile digest: a8f7638c3609. Update with `software-factory update --force`; consumer edits may be overwritten.
 # Print the deterministic triage outcome: pass, needs-info, block, or invalid.
 
 set -euo pipefail

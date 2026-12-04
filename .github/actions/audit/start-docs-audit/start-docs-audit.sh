@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/start-docs-audit/start-docs-audit.sh. Profile digest: b966e5f28ee2. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/start-docs-audit/start-docs-audit.sh. Profile digest: a8f7638c3609. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Start the documentation audit from the belt once it is due (feature 009 FR-028).
 #
