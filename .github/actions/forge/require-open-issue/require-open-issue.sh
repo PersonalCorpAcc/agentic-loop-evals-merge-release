@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/forge/require-open-issue/require-open-issue.sh. Profile digest: a8f7638c3609. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/forge/require-open-issue/require-open-issue.sh. Profile digest: bfcd8840af58. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Is the issue still open? (feature 009 FR-018) A queued run starts long after it was dispatched,
 # and the issue can be closed in between; without this a closed issue starts a model, burns a run

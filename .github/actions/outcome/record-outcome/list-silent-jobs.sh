@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/record-outcome/list-silent-jobs.sh. Profile digest: a8f7638c3609. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/record-outcome/list-silent-jobs.sh. Profile digest: bfcd8840af58. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Every deterministic router job that writes no outcome line, one per line (FR-058, FR-173).
 #
